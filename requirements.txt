@@ -1,0 +1,12 @@
+transformers
+datasets
+peft
+trl
+torch
+accelerate
+bitsandbytes
+streamlit
+pandas
+numpy
+huggingface_hub
+sentencepiece
